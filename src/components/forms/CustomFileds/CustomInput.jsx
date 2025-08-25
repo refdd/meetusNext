@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
-import { Mail, Lock, Eye, EyeOff } from "lucide-react";
+import Image from "next/image";
+import { Eye, EyeOff } from "lucide-react";
 
 const CustomInput = ({
   name,
@@ -17,10 +18,26 @@ const CustomInput = ({
 
   const getIcon = () => {
     if (type === "email" || name === "email") {
-      return <Mail className="w-5 h-5 text-gray-400" />;
+      return (
+        <Image
+          src="/assets/sms.svg" // put your mail icon in /public/icons/
+          alt="email icon"
+          width={20}
+          height={20}
+          className="text-gray-400"
+        />
+      );
     }
     if (type === "password" || name === "password") {
-      return <Lock className="w-5 h-5 text-gray-400" />;
+      return (
+        <Image
+          src="/assets/lock.svg" // put your lock icon in /public/icons/
+          alt="lock icon"
+          width={20}
+          height={20}
+          className="text-gray-400"
+        />
+      );
     }
     return null;
   };

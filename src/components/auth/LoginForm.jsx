@@ -78,7 +78,7 @@ function LoginForm() {
                   : "bg-[#9414FF] text-white"
               }`}
           >
-            {loading ? "Signing in..." : "Submit"}
+            {loading ? "Signing in..." : "Login"}
           </button>
 
           <p className="text-center text-sm text-gray-500 pt-5">
