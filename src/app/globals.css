@@ -2,6 +2,7 @@
 
 :root {
   /* Custom palette from tailwind.config.js */
+  --font-family: var(--font-abeezee);
   --bs-primary: #7a3af9;
   --bs-primary-dark: #5b2bd3;
   --bs-secondary: #e879f9;
@@ -53,6 +54,7 @@
 }
 
 @theme inline {
+  --font-abeezee: var(--font-abeezee);
   --color-bs-primary: var(--bs-primary);
   --color-bs-primary-dark: var(--bs-primary-dark);
   --color-bs-secondary: var(--bs-secondary);
@@ -99,6 +101,7 @@
 }
 
 body {
+  font-family: var(--font-abeezee);
 }
 /* auth page */
 .auth-container::before {
